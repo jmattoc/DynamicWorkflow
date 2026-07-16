@@ -1,0 +1,67 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+!.vscode/extensions.json
+.idea/
+
+# =========================
+# Git / tooling logs
+# =========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Frontend (Node / Vite)
+# =========================
+DynamicWorkflow_FrontEnd/node_modules/
+DynamicWorkflow_FrontEnd/dist/
+DynamicWorkflow_FrontEnd/dist-ssr/
+DynamicWorkflow_FrontEnd/.vite/
+DynamicWorkflow_FrontEnd/.cache/
+
+# Env files (keep examples committed)
+DynamicWorkflow_FrontEnd/.env
+DynamicWorkflow_FrontEnd/.env.*
+!DynamicWorkflow_FrontEnd/.env.example
+
+# =========================
+# Backend (.NET)
+# =========================
+**/bin/
+**/obj/
+
+# VS / Rider user files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET test and coverage artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# Local app data generated at runtime
+DynamicWorkflow_Backend/**/App_Data/
+
+# Publish / package outputs
+publish/
+out/
+
+# NuGet package cache folders (if created in repo)
+packages/
+*.nupkg
+*.snupkg
